@@ -30,7 +30,7 @@ Who it's for: content creators and gamers first, then freelancers, students, par
 - Omar Osama Mohamed Zein (Team Leader)
 - Abdullah Khaled Ali Khalil
 - Omar Elfarouk Mohamed
-- Mohamed Elbadry Mohamed Eldeek
+- Mohamed Ahmed Fathy Mohamed
 - Omar Hany Mostafa Ismail
 
 ---
