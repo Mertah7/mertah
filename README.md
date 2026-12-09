@@ -101,6 +101,10 @@ Youssef Ayman, DEPI Digital Marketing Specialist track
 ## 📁 Project Files
 
 The final project file brings everything together in one document:
+https://drive.google.com/drive/folders/1UkN_EGm5VeDUgjw4Aug6CmsObAstoYQE?usp=sharing
+
+
+
 
 - Milestone 1: Golden Circle, Business Model Canvas, Market Analysis, STP + SWOT + Buyer Personas, SOSTAC Marketing Plan, Chosen Platforms Strategy
 - Milestone 2: Content Strategy, Content Calendar (14 ideas), Publishing Report, the 14 published posts, and publishing proof screenshots
